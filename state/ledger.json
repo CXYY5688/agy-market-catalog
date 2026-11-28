@@ -386,7 +386,8 @@
       "claimedMcpServers": [
         "agy-notify_notify"
       ],
-      "registeredAt": "2026-11-28T10:24:57.328Z"
+      "registeredAt": "2026-11-28T10:24:57.328Z",
+      "nodeId": "R_kgDOV-_fTQ"
     }
   }
 }
