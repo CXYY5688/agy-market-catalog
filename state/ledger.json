@@ -157,7 +157,27 @@
         "soul-md_soul-md"
       ],
       "registeredAt": "2026-11-27T03:21:02.280Z",
-      "nodeId": "R_kgDOV01gzQ"
+      "nodeId": "R_kgDOV01gzQ",
+      "lastEscalation": {
+        "fromVersion": "2.3.9",
+        "toVersion": "2.4.0",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_HOOKS:SessionStart"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [
+            "SessionStart"
+          ],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-11-29T06:49:31.724Z"
+      }
     },
     "think-zh": {
       "entrySlug": "a16nights__antigravity-think-zh",
