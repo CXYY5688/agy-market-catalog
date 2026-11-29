@@ -103,7 +103,10 @@
         "azure-prism_azure-prism"
       ],
       "registeredAt": "2026-11-27T03:20:44.805Z",
-      "nodeId": "R_kgDOV3KWeg"
+      "nodeId": "R_kgDOV3KWeg",
+      "missCount": 1,
+      "firstMissedAt": "2026-11-29T22:49:36.047Z",
+      "lastCheckedAt": "2026-11-29T22:49:36.047Z"
     },
     "lanxi-memory": {
       "entrySlug": "a16nights__antigravity-lanxi-memory",
@@ -422,7 +425,8 @@
       "claimedMcpServers": [
         "azure-drop_azure-drop-nav"
       ],
-      "registeredAt": "2026-11-29T20:03:17.404Z"
+      "registeredAt": "2026-11-29T20:03:17.404Z",
+      "nodeId": "R_kgDOV8TNRA"
     },
     "azure-lens": {
       "entrySlug": "a16nights__antigravity-azure-lens",
@@ -440,7 +444,8 @@
         "azure-lens_azure-lens",
         "azure-lens_azure-lens-nav"
       ],
-      "registeredAt": "2026-11-29T20:03:19.029Z"
+      "registeredAt": "2026-11-29T20:03:19.029Z",
+      "nodeId": "R_kgDOV-tlWg"
     }
   }
 }
