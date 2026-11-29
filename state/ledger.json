@@ -408,6 +408,39 @@
       ],
       "registeredAt": "2026-11-28T10:24:57.328Z",
       "nodeId": "R_kgDOV-_fTQ"
+    },
+    "azure-drop": {
+      "entrySlug": "a16nights__antigravity-azure-drop",
+      "canonicalName": "azure-drop",
+      "repositoryId": 1472515396,
+      "ownerId": 104626775,
+      "repoFullName": "A16Nights/antigravity-azure-drop",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "azure-drop_azure-drop-nav"
+      ],
+      "registeredAt": "2026-11-29T20:03:17.404Z"
+    },
+    "azure-lens": {
+      "entrySlug": "a16nights__antigravity-azure-lens",
+      "canonicalName": "azure-lens",
+      "repositoryId": 1475044698,
+      "ownerId": 104626775,
+      "repoFullName": "A16Nights/antigravity-azure-lens",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "azure-lens"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "azure-lens_azure-lens",
+        "azure-lens_azure-lens-nav"
+      ],
+      "registeredAt": "2026-11-29T20:03:19.029Z"
     }
   }
 }
