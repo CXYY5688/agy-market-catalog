@@ -76,7 +76,7 @@ curl -fsSL https://raw.githubusercontent.com/azwosile/agy-market/main/scripts/in
 | `yuhuan-dev__antigravity-usage-monitor` | `usage-monitor` | `1.5.7` | [`yuhuan-dev/antigravity-usage-monitor`](https://github.com/yuhuan-dev/antigravity-usage-monitor) | `sidecar-ui`, `mcp-stdio`, `host-enhancement` (`cdp`) | Antigravity 全客户端用量监控：实时 TPS/TTFT/费用、10 类上下文构成、四池额度追踪与租约预占、子代理/Swarm 隔离、历史趋势热力图与项目归因排行、调用明细异常筛选、xlsx 报表导出、跨端会话迁移、按模型上下文限制。覆盖 Desktop 顶栏胶囊与侧栏、IDE 胶囊、CLI statusLine 及独立 Web，不修改 app.asar，无 npm 依赖。 |
 | `yukikaguraa__agy-archive-manager` | `archive-manager` | `2.4.0` | [`YukiKaguraA/agy-archive-manager`](https://github.com/YukiKaguraA/agy-archive-manager) | `sidecar-ui`, `host-enhancement` (`cdp`) | Google Antigravity 原生会话与归档管理插件：支持分类检索、完整记录免恢复预览、超长自动折叠、原地归档/恢复撤回与导出 Markdown。 |
 | `yunjuanyunshu114-byte__antigravity-observer` | `gemini-neko-cockpit` (`TAG_MUTATION_BLOCKED`) | `1.4.0` | [`yunjuanyunshu114-byte/antigravity-observer`](https://github.com/yunjuanyunshu114-byte/antigravity-observer) | `sidecar-ui`, `host-enhancement` (`app-asar`) | Google Antigravity 2.0 应用内右下角 Gemini 猫娘桌面挂件与上下文 Token / 缓存命中率 / 模型额度实时观察台。 |
-| `zou172866__agy-dart` | `agy-dart` | `1.10.4` | [`zou172866/Antigravity-agy-dart`](https://github.com/zou172866/Antigravity-agy-dart) | `global-rules`, `sidecar-ui`, `mcp-stdio`, `lifecycle-hooks` | Antigravity 全合一低延迟加速、KV-Cache 保护、上下文窗口守卫与 Sidecar 卡死看门狗面板插件。 |
+| `zou172866__agy-dart` | `agy-dart` | `1.10.6` | [`zou172866/Antigravity-agy-dart`](https://github.com/zou172866/Antigravity-agy-dart) | `global-rules`, `sidecar-ui`, `mcp-stdio`, `lifecycle-hooks` | Antigravity 全合一低延迟加速、KV-Cache 保护、上下文窗口守卫与 Sidecar 卡死看门狗面板插件。 |
 <!-- CATALOG-TABLE:END -->
 
 ---
