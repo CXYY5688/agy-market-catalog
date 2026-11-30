@@ -104,9 +104,9 @@
       ],
       "registeredAt": "2026-11-27T03:20:44.805Z",
       "nodeId": "R_kgDOV3KWeg",
-      "missCount": 2,
+      "missCount": 3,
       "firstMissedAt": "2026-11-29T22:49:36.047Z",
-      "lastCheckedAt": "2026-11-30T04:03:57.724Z"
+      "lastCheckedAt": "2026-11-30T16:00:34.623Z"
     },
     "lanxi-memory": {
       "entrySlug": "a16nights__antigravity-lanxi-memory",
@@ -485,7 +485,8 @@
       "claimedMcpServers": [
         "sweetquest_sq"
       ],
-      "registeredAt": "2026-11-30T08:28:10.577Z"
+      "registeredAt": "2026-11-30T08:28:10.577Z",
+      "nodeId": "R_kgDOV_m8nA"
     }
   }
 }
