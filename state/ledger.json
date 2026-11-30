@@ -104,9 +104,9 @@
       ],
       "registeredAt": "2026-11-27T03:20:44.805Z",
       "nodeId": "R_kgDOV3KWeg",
-      "missCount": 1,
+      "missCount": 2,
       "firstMissedAt": "2026-11-29T22:49:36.047Z",
-      "lastCheckedAt": "2026-11-29T22:49:36.047Z"
+      "lastCheckedAt": "2026-11-30T04:03:57.724Z"
     },
     "lanxi-memory": {
       "entrySlug": "a16nights__antigravity-lanxi-memory",
@@ -445,7 +445,30 @@
         "azure-lens_azure-lens-nav"
       ],
       "registeredAt": "2026-11-29T20:03:19.029Z",
-      "nodeId": "R_kgDOV-tlWg"
+      "nodeId": "R_kgDOV-tlWg",
+      "lastEscalation": {
+        "fromVersion": "0.1.0",
+        "toVersion": "0.2.0",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_BADGES:lifecycle-hooks",
+          "ADDED_HOOKS:PreInvocation"
+        ],
+        "escalation": {
+          "addedBadges": [
+            "lifecycle-hooks"
+          ],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [
+            "PreInvocation"
+          ],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 335,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-11-30T04:03:57.724Z"
+      }
     }
   }
 }
