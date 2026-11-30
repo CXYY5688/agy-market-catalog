@@ -56,6 +56,7 @@ curl -fsSL https://raw.githubusercontent.com/azwosile/agy-market/main/scripts/in
 <!-- CATALOG-TABLE:START -->
 | 目录 ID | 规范名 (`canonicalName`) | 版本 | GitHub 仓库 | 能力徽章 | 简介 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `a16nights__antigravity-astral-quest` | `sweetquest` | `0.1.4` | [`A16Nights/antigravity-astral-quest`](https://github.com/A16Nights/antigravity-astral-quest) | `global-rules`, `sidecar-ui`, `mcp-stdio` | 星辉委托板（Beta）：零依赖 Windows 多游戏日常调度、巡航流程工坊与二游活动甘特日历管家，支持 5 大脚本引擎可视化配置、自适应卡死守护、OCR 自动跳过及个人/多 QQ 群长图日报。 |
 | `a16nights__antigravity-azure-compass` | `agent-presets` | `1.5.1` | [`A16Nights/antigravity-azure-compass`](https://github.com/A16Nights/antigravity-azure-compass) | `sidecar-ui`, `mcp-stdio`, `lifecycle-hooks` | 苍蓝罗盘：Agent 工作模式预设中心、全局 AGENTS.md 无损热同步编辑器与上下文水位监测插件，支持自动 /compact 压缩联动、外接模型防掉线强化与苍蓝侧栏总控。 |
 | `a16nights__antigravity-azure-corridor` | `azure-corridor` (`TAG_MUTATION_BLOCKED`) | `1.2.3` | [`A16Nights/antigravity-azure-corridor`](https://github.com/A16Nights/antigravity-azure-corridor) | `sidecar-ui`, `mcp-stdio` | 苍蓝回廊：100% 直连 Antigravity 2.35+ 官方 ConversationService 与工作区配置，支持 FTS5 正文全文搜索、官方分组/标签/归档双向同步与跨工作区转移续聊。 |
 | `a16nights__antigravity-azure-drop` | `azure-drop` | `1.0.2` | [`A16Nights/antigravity-azure-drop`](https://github.com/A16Nights/antigravity-azure-drop) | `sidecar-ui`, `mcp-stdio`, `host-enhancement` (`app-asar`, `cdp`) | 苍蓝流笺：零 app.asar 侵入的 Antigravity 输入体验增强插件，经本机 CDP 支持拖拽/粘贴文件直插原生青色标签、内存截图无损 PNG 落盘、高清灯箱预览与顶栏面包屑右键菜单。 |

@@ -469,6 +469,23 @@
         },
         "detectedAt": "2026-11-30T04:03:57.724Z"
       }
+    },
+    "sweetquest": {
+      "entrySlug": "a16nights__antigravity-astral-quest",
+      "canonicalName": "sweetquest",
+      "repositoryId": 1475984540,
+      "ownerId": 104626775,
+      "repoFullName": "A16Nights/antigravity-astral-quest",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "sweetquest"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "sweetquest_sq"
+      ],
+      "registeredAt": "2026-11-30T08:28:10.577Z"
     }
   }
 }
