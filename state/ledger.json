@@ -487,6 +487,23 @@
       ],
       "registeredAt": "2026-11-30T08:28:10.577Z",
       "nodeId": "R_kgDOV_m8nA"
+    },
+    "agy-vcp-cards": {
+      "entrySlug": "cxyy5688__agy-vcp-cards",
+      "canonicalName": "agy-vcp-cards",
+      "repositoryId": 1476180421,
+      "ownerId": 327295056,
+      "repoFullName": "CXYY5688/agy-vcp-cards",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "vcp-cards"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-vcp-cards_vcp"
+      ],
+      "registeredAt": "2026-12-01T03:33:58.018Z"
     }
   }
 }
